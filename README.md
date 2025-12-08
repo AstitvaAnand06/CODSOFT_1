@@ -18,6 +18,7 @@ Saves and loads the trained model and vectorizer through joblib.
 
 📂 Dataset
 The model is trained on the IMDB Genre Classification dataset.
+https://www.kaggle.com/datasets/hijest/genre-classification-dataset-imdb
 
 ⚙️ How It Works
 
